@@ -1,0 +1,353 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --vinho: #6f1d1b;
+    --dourado: #bb9457;
+    --marrom: #432818;
+    --caramelo: #99582a;
+    --baunilha: #ffe6a7;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--marrom);
+    color: var(--baunilha);
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background-color: var(--vinho);
+    padding: 20px 8%;
+    border-bottom: 2px solid var(--dourado);
+}
+
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: var(--baunilha);
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--dourado);
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: var(--baunilha);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: var(--dourado);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--baunilha);
+    outline-offset: 5px;
+}
+
+/* APRESENTAÇÃO */
+.inicio {
+    min-height: 570px;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.inicio-texto {
+    max-width: 600px;
+}
+
+.destaque,
+.subtitulo {
+    color: var(--dourado);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.inicio h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.inicio h1 span {
+    color: var(--dourado);
+}
+
+.inicio h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.inicio-texto p:not(.destaque) {
+    color: var(--baunilha);
+    margin-bottom: 25px;
+}
+
+/* FOTO */
+.inicio-foto img {
+    width: 310px;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 25px;
+    border: 4px solid var(--dourado);
+    box-shadow: 0 0 25px rgba(187, 148, 87, 0.25);
+}
+
+/* BOTÕES */
+.botao {
+    display: inline-block;
+    background-color: var(--dourado);
+    color: var(--marrom);
+    padding: 13px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--baunilha);
+    transform: translateY(-3px);
+}
+
+/* SEÇÕES */
+.secao {
+    padding: 75px 10%;
+}
+
+.secao h2 {
+    font-size: 32px;
+    margin: 10px 0 30px;
+}
+
+.sobre {
+    background-color: var(--vinho);
+}
+
+.sobre > p:not(.subtitulo) {
+    color: var(--baunilha);
+    max-width: 900px;
+    margin-bottom: 18px;
+}
+
+/* HABILIDADES */
+.grade-habilidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.habilidade {
+    background-color: var(--vinho);
+    border: 1px solid var(--dourado);
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.habilidade:hover {
+    border-color: var(--baunilha);
+    transform: translateY(-5px);
+}
+
+.habilidade h3 {
+    color: var(--dourado);
+    margin-bottom: 10px;
+}
+
+.habilidade p {
+    color: var(--baunilha);
+}
+
+/* FORMAÇÃO */
+.formacao-card {
+    background-color: var(--vinho);
+    border-left: 4px solid var(--dourado);
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 800px;
+}
+
+.formacao-card h3 {
+    color: var(--dourado);
+    margin-bottom: 15px;
+}
+
+.formacao-card p {
+    color: var(--baunilha);
+    margin-bottom: 10px;
+}
+
+/* PROJETOS */
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.projeto {
+    background-color: var(--vinho);
+    border: 1px solid var(--dourado);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    border-color: var(--baunilha);
+    transform: translateY(-5px);
+}
+
+.projeto img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.projeto-conteudo {
+    padding: 22px;
+}
+
+.projeto-conteudo h3 {
+    color: var(--dourado);
+    margin-bottom: 12px;
+}
+
+.projeto-conteudo p {
+    color: var(--baunilha);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* CONTATO */
+.contato {
+    text-align: center;
+    background-color: var(--vinho);
+}
+
+.contato p:not(.subtitulo) {
+    color: var(--baunilha);
+    margin-bottom: 25px;
+}
+
+/* RODAPÉ */
+.rodape {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--marrom);
+    border-top: 2px solid var(--dourado);
+    color: var(--baunilha);
+    font-size: 14px;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+
+    .cabecalho {
+        padding: 18px 5%;
+    }
+
+    .navegacao {
+        flex-direction: column;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 7%;
+        gap: 35px;
+    }
+
+    .inicio h1 {
+        font-size: 34px;
+    }
+
+    .inicio-foto img {
+        width: 260px;
+        height: 310px;
+    }
+
+    .secao {
+        padding: 55px 7%;
+    }
+
+    .grade-habilidades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grade-projetos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULAR */
+@media (max-width: 480px) {
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .inicio h1 {
+        font-size: 29px;
+    }
+
+    .inicio h2 {
+        font-size: 19px;
+    }
+
+    .inicio-foto img {
+        width: 220px;
+        height: 270px;
+    }
+
+    .secao h2 {
+        font-size: 27px;
+    }
+
+    .grade-habilidades,
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+
+    .secao {
+        padding: 45px 6%;
+    }
+}
